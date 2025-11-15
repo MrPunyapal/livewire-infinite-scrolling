@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "56094270a85e4cbc0415eec9590e0c57",
+    "content-hash": "13b2289195c0d72e3d5ab6656343368d",
     "packages": [
         {
             "name": "brick/math",
@@ -2010,16 +2010,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v3.6.4",
+            "version": "v4.0.0-beta.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "ef04be759da41b14d2d129e670533180a44987dc"
+                "reference": "28efe84a67ce8e0cf4d5afeeed577baebd03e745"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/ef04be759da41b14d2d129e670533180a44987dc",
-                "reference": "ef04be759da41b14d2d129e670533180a44987dc",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/28efe84a67ce8e0cf4d5afeeed577baebd03e745",
+                "reference": "28efe84a67ce8e0cf4d5afeeed577baebd03e745",
                 "shasum": ""
             },
             "require": {
@@ -2074,7 +2074,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v3.6.4"
+                "source": "https://github.com/livewire/livewire/tree/v4.0.0-beta.1"
             },
             "funding": [
                 {
@@ -2082,7 +2082,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-07-17T05:12:15+00:00"
+            "time": "2025-10-28T07:20:09+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -9550,7 +9550,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "livewire/livewire": 10
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {

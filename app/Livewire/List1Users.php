@@ -6,7 +6,7 @@ use App\Models\User;
 use Livewire\Component;
 use Livewire\WithPagination;
 
-class ListUsers extends Component
+class List1Users extends Component
 {
     use WithPagination;
 
@@ -15,15 +15,10 @@ class ListUsers extends Component
 
     public function render()
     {
-        $users = User::simplePaginate($this->offset);
+        $users = User::offset($this->offset)->limit($this->perPage)->get();
 
         return view('livewire.list-users', [
             'users' => $users,
         ]);
-    }
-
-    public function loadMore()
-    {
-        $this->offset += $this->perPage;
     }
 }
